@@ -18,6 +18,8 @@ Running the first cells of [`playlist_scraper_v2.ipynb`](playlist_scraper_v2.ipy
 7 links were found, of which 6 were spotify links, of those 3 where songs
 ```
 
+Three songs, not two: the same track is in there twice with a different `?si=` share code, and nothing dedupes it.
+
 The cells after that are scratch work pointing at chat exports and spreadsheets that aren't included here, so running the notebook top to bottom stops at a `FileNotFoundError`.
 
 Nothing here talks to the Spotify API. Adding the tracks it found to a real playlist was a manual copy-paste job at the end.
@@ -57,7 +59,7 @@ Timeline: written November 2021, re-run on newer chat exports in April 2023 (whi
 ## Known limitations, as written
 
 - Assumes the Android WhatsApp export format (`DD/MM/YYYY, HH:MM - Name: message`). An iPhone export, or a different locale's date format, won't parse.
-- Splits each line on commas and joins it back without them, so every comma inside a message is silently dropped. A continuation line whose leading text happens to parse as a date gets read as a new message instead.
+- Splits each line on commas and joins it back without them, so every comma inside a message is silently dropped. A continuation line whose leading text happens to parse as a date (`Friday, see you there …`) gets split off as its own row, then silently dropped along with any link on it.
 - Only takes the *first* URL per message — a message with two links loses the second.
 - Hit `cp1252` decode errors on real exports and worked around it with `errors="ignore"`, which silently drops bytes rather than fixing the encoding.
 - The duplicate check compares exact URL strings, so the same track shared with a different `?si=` tracking parameter slips through.
