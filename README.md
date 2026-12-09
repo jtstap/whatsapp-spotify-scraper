@@ -10,11 +10,13 @@ A personal project from November 2021. A friend and I had been trading song link
 4. Narrows that to Spotify links, then splits them into standalone tracks, albums, and tracks that were shared from inside a playlist.
 5. Writes everything it found to `URLs.txt`.
 
-Running [`playlist_scraper_v2.ipynb`](playlist_scraper_v2.ipynb) against the included [`whatsapp_chat1.txt`](whatsapp_chat1.txt) sample gives:
+Running the first cells of [`playlist_scraper_v2.ipynb`](playlist_scraper_v2.ipynb) against the included [`whatsapp_chat1.txt`](whatsapp_chat1.txt) sample gives:
 
 ```
 5 links were found, of which 4 were spotify links, of those 2 where songs
 ```
+
+The cells after that are scratch work pointing at chat exports and spreadsheets that aren't included here, so running the notebook top to bottom stops at a `FileNotFoundError`.
 
 Nothing here talks to the Spotify API. Adding the tracks it found to a real playlist was a manual copy-paste job at the end.
 
