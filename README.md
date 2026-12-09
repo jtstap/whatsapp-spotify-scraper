@@ -10,7 +10,7 @@ A personal project from November 2021. A friend and I had been trading song link
 4. Narrows that to Spotify links, then splits them into standalone tracks, albums, and tracks that were shared from inside a playlist.
 5. Writes everything it found to `URLs.txt`.
 
-Running [`playlist_scraper.ipynb`](playlist_scraper.ipynb) against the included [`whatsapp_chat1.txt`](whatsapp_chat1.txt) sample gives:
+Running [`playlist_scraper_v2.ipynb`](playlist_scraper_v2.ipynb) against the included [`whatsapp_chat1.txt`](whatsapp_chat1.txt) sample gives:
 
 ```
 5 links were found, of which 4 were spotify links, of those 2 where songs
@@ -22,7 +22,7 @@ Nothing here talks to the Spotify API. Adding the tracks it found to a real play
 
 | File | What it is |
 |---|---|
-| [`playlist_scraper.ipynb`](playlist_scraper.ipynb) | The version that worked. A `scraper()` function, plus the filtering that splits Spotify links into tracks / albums / playlists. |
+| [`playlist_scraper_v2.ipynb`](playlist_scraper_v2.ipynb) | The version that worked. A `scraper()` function, plus the filtering that splits Spotify links into tracks / albums / playlists. |
 | [`playlist_scraper_v1.ipynb`](playlist_scraper_v1.ipynb) | The first attempt, kept as-is. Includes dead ends: a `np.loadtxt` approach that was never going to work on chat text, and a repurposed link-to-Chrome-bookmarks script. |
 | [`duplicate_remover.ipynb`](duplicate_remover.ipynb) | A follow-up from December 2021 for finding tracks that got shared twice. |
 | [`whatsapp_chat1.txt`](whatsapp_chat1.txt) | A small made-up sample chat in the format the code expects. |
