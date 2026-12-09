@@ -1,0 +1,8 @@
+02/02/2018, 20:48 - Person A: Hey
+02/02/2018, 20:54 - Person B: Hoi
+02/02/2018, 20:55 - Person A: moet je horen https://open.spotify.com/track/EXAMPLETRACKID0000001
+02/02/2018, 21:02 - Person B: https://open.spotify.com/track/EXAMPLETRACKID0000002?si=EXAMPLESHARECODE
+02/02/2018, 21:10 - Person A: hele album is goed https://open.spotify.com/album/EXAMPLEALBUMID0000001
+03/02/2018, 09:15 - Person B: deze staat in een playlist https://open.spotify.com/track/EXAMPLETRACKID0000003?context=spotify%3Aplaylist%3AEXAMPLEPLAYLISTID
+03/02/2018, 09:20 - Person A: en dit is geen spotify https://youtu.be/EXAMPLEVIDEOID
+03/02/2018, 09:21 - Person B: top
