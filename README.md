@@ -35,7 +35,7 @@ What I wrote myself: the `scraper()` wrapper, combining several chat exports int
 
 ## Honest notes
 
-This is published as it was written, bad code such dead cells, commented-out attempts, a leftover `print(data[7982])` from debugging, a `Diff()` function defined twice, and a `webbrowser.open()` call that was never imported. I've deliberately not cleaned any of that up. The point of putting it up is to show what my self-taught code actually looked like in 2021. Before you could clean up your code with a promt. 
+This is published as it was written, bad code such as dead cells, commented-out attempts, a leftover `print(data[7982])` from debugging, a `Diff()` function defined twice, and a `webbrowser.open()` call that was never imported. I've deliberately not cleaned any of that up. The point of putting it up is to show what my self-taught code actually looked like in 2021. Before you could clean up your code with a prompt.
 
 Two things were changed before publishing: names and chat filenames were replaced with placeholders, and the saved cell outputs were cleared, because they contained real links and locations from private chats.
 
