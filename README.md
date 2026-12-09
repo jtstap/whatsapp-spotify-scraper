@@ -29,13 +29,13 @@ Nothing here talks to the Spotify API. Adding the tracks it found to a real play
 
 ## Credit where it's due
 
-The chat-parsing core — `is_date`, `convert_messages_to_list` and the URL regex in `extract_url` — was adapted from a script/tutorial I found online at the time. I no longer have the source link, and the regex itself carries a Stack Overflow credit in its docstring. The Chrome-bookmark export code in the v1 notebook came from that same source and is not mine.
+The chat-parsing core, `is_date`, `convert_messages_to_list` and the URL regex in `extract_url`, was adapted from a script/tutorial I found online at the time. I no longer have the source link, and the regex itself carries a Stack Overflow credit in its docstring. The Chrome-bookmark export code in the v1 notebook came from that same source and is not mine.
 
 What I wrote myself: the `scraper()` wrapper, combining several chat exports into one list, the Spotify track/album/playlist filtering, the `Diff()` helper, and the duplicate remover.
 
 ## Honest notes
 
-This is published as it was written, warts included — dead cells, commented-out attempts, a leftover `print(data[7982])` from debugging, a `Diff()` function defined twice, and a `webbrowser.open()` call that was never imported. I've deliberately not cleaned any of that up. The point of putting it up is to show what my self-taught code actually looked like in 2021, back when you wrote this kind of thing by reading Stack Overflow rather than asking a model.
+This is published as it was written, bad code such dead cells, commented-out attempts, a leftover `print(data[7982])` from debugging, a `Diff()` function defined twice, and a `webbrowser.open()` call that was never imported. I've deliberately not cleaned any of that up. The point of putting it up is to show what my self-taught code actually looked like in 2021. Before you could clean up your code with a promt. 
 
 Two things were changed before publishing: names and chat filenames were replaced with placeholders, and the saved cell outputs were cleared, because they contained real links and locations from private chats.
 
